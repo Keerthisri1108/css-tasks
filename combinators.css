@@ -1,0 +1,20 @@
+/* Descendent selector( )  */
+#img_blk img{
+    height: 200px;
+    width: 250px;
+}
+
+/* child selector(>) */
+#img_blk>img{
+    border: 10px solid red;
+}
+
+/* adjecent sibling (+) */
+p+button{
+    background-color: blue;
+}
+
+/* genaral sibling */
+p~button{
+    border: 5px solid orange;
+}

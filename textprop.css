@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Alumni+Sans+SC:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+    /* background-color: aqua; */
+    /* background-image: url('https://tse2.mm.bing.net/th?id=OIP.Pk1xudIN3fWXMkWNfHXI7wHaEo&pid=Api&P=0&h=180'); */
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    /* background-image: linear-gradient(to right bottom,red,orange,yellow,yellowgreen); */
+    background-image: radial-gradient(ellipse,black,red,orange,yellow,yellowgreen);
+}
+#text{
+    /* color: brown ; */
+    /* color: #ff0000; */
+    /* color: rgb(255, 92, 119); */
+    color: rgba(255, 6, 155, 0.7 );
+    text-align: center;
+    /* left/right/center/justify */
+    text-transform: capitalize;
+    /* uppercase/lowercase/capitalize */
+    text-shadow: 2px 5px 10px green;
+    /* x-axis y-axis blurness color */
+    /* text-decoration: ; */
+    /* text-decoration-line: overline; */
+    /* overline/underline/line-through */
+    /* text-decoration-style: wavy; */
+    /* dotted/dashed/double/solid/wavy */
+    /* text-decoration-color: blue; */
+    /* text-decoration-thickness: 2px; */
+    text-decoration: 2px underline dotted blue;
+}
+
+p{
+    color: white;
+    text-align: justify;
+    text-indent: 300px;
+    letter-spacing: 5px;
+    word-spacing: 10px;
+    line-height: 2;
+    font-size: 20px;
+    /* font-style: italic; */
+    font-weight: 600;
+    font-family: "Alumni Sans SC", sans-serif;
+}

@@ -1,0 +1,49 @@
+/* link : to style the unvisited link */
+a:link{
+    color: orange;
+}
+/* visited : to style the visited link */
+a:visited{
+    color: aqua;
+}
+/* active : to style the active link */
+a:active{
+    color: yellowgreen;
+}
+/* hover : to style the element once we move the mouse on it */
+a:hover{
+    color: darkorchid;
+}
+
+h1:hover{
+    background-color: skyblue;
+}
+
+/* focus : to style th focused text field */
+input:focus{
+    background-color: greenyellow;
+}
+
+/*  */
+main h2:first-child{
+    color: red;
+}
+
+main h2:last-child{
+    color: darkorange;
+}
+
+main h2:nth-child(4){
+    color: deeppink;
+}
+
+/* even/2n */
+main h2:nth-child(2n){
+    background-color: lightblue;
+}
+
+/* odd/2n+1 */
+main h2:nth-child(2n+1){
+    background-color: grey;
+}
+

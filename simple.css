@@ -1,0 +1,28 @@
+/* universal selector(*) */
+*{
+    border: 2px solid blue;
+}
+
+/* id selector(#) */
+#text{
+    color: darkorange;
+}
+
+/* class selector(.) */
+.para{
+   background-color: yellowgreen; 
+}
+
+.demo{
+    color: red;
+}
+
+/* element selector */
+button{
+    background-color: green;
+}
+
+/* grouping selector(,) */
+#text,.para{
+    font-size: 30px;
+}

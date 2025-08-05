@@ -1,0 +1,38 @@
+div{
+    height: 100px;
+    width: 100px;
+}
+
+/* static : default value */
+.box1{
+    background-color: blue;
+    position: static;
+    left: 200px;
+}
+/* relative : element starts moving from its current position and it will not allow other elements to sit in their position so it create white space */
+.box2{
+    background-color: orange;
+    position: relative;
+    left: 200px;
+    top: 30px;
+}
+/* absolute : element strats moving from its root element and it will  allow other elements to sit in their position so it will not create white space  */
+.box3{
+    background-color: yellow;
+    position: absolute;
+    top: 100px;
+    left: 200px;
+}
+/* fixed : element will the specified position and will stick over tht position */
+.box4{
+    background-color: green;
+    position: fixed;
+    left: 300px;
+    top: 300px;
+}
+/* sticky : element will be scrollable until it reaches specified position */
+.box5{
+    background-color: gold;
+    position: sticky;
+    top: 5px;
+}

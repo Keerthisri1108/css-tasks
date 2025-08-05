@@ -1,0 +1,66 @@
+body{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: aqua;
+    /* binding animation */
+    animation: dj 3s infinite linear;
+}
+div{
+    height: 150px;
+    width: 150px;
+    background-color: orange;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* binding animation */
+    animation-name: demo;
+    animation-duration: 2s;
+    animation-delay: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-direction: alternate;
+}
+div i{
+    font-size: 50px;
+    color: white;
+}
+
+/* creating animation */
+@keyframes demo {
+    from{
+        transform: rotate(0deg) scale(1);
+        background-color: orange;
+    }
+    to{
+        transform: rotate(360deg) scale(2);
+        background-color: darkblue;
+    }
+}
+
+/* creating animation */
+@keyframes dj{
+    0%{
+        background-color: aqua;
+    }
+    10%{
+        background-color: lawngreen;
+    }
+    30%{
+        background-color: deeppink;
+    }
+    60%{
+        background-color: dodgerblue;
+    }
+    80%{
+        background-color: crimson;
+    }
+    100%{
+        background-color: gold;
+    }
+}
+
+

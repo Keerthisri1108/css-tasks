@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo Element selector</title>
+    <style>
+        p::first-letter{
+            color: yellowgreen;
+            font-size: 100px;
+        }
+        p::first-line{
+            background-color: aqua;
+        }
+        p::before{
+            content: "Hello😍✅";
+        }
+        p::after{
+            content: "Bye👍🥳";
+        }
+        p::selection{
+            background-color: yellow;
+            color: brown;
+        }
+        ul li::marker{
+            color: aquamarine;
+        }
+    </style>
+</head>
+<body>
+    <!-- Pseudo Element selector (::) : first-letter,first-line,before,after,selection,marker -->
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis impedit quod blanditiis, laborum facere culpa animi. A consequuntur neque, sequi aliquam amet ex dolorem laborum quis nulla placeat sunt ullam deleniti corrupti ipsam earum officia. Sint beatae possimus, sunt blanditiis laboriosam officiis eum quo ipsa enim. Beatae eos aliquid possimus obcaecati, nam iste officiis aut velit, perferendis, repudiandae animi libero rerum ab vitae aspernatur? Recusandae debitis mollitia hic consequatur distinctio dicta possimus reprehenderit eos eius aliquam autem quisquam esse dignissimos quas blanditiis dolorum magnam modi amet, fuga corporis neque. Assumenda sapiente obcaecati quam doloribus delectus iusto quos? Rem, nostrum itaque.</p>
+
+    <ul>
+        <li>hiiii</li>
+        <li>hiiii</li>
+        <li>hiiii</li>
+        <li>hiiii</li>
+    </ul>
+</body>
+</html>
